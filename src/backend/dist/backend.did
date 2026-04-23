@@ -1,0 +1,12 @@
+type Donation = 
+ record {
+   amount: nat;
+   id: nat;
+   message: opt text;
+   name: opt text;
+   timestamp: text;
+ };
+service : {
+  getDonations: () -> (vec Donation) query;
+  submitDonation: (name: opt text, amount: nat, message: opt text) -> (nat);
+}

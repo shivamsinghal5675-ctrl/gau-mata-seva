@@ -1,0 +1,22 @@
+{
+  "overview": "A devotional donation website named 'Gau Mata Ke Seva Ke Liye' (For the Service of Holy Cow). Donors can select preset UPI amounts (₹5 to ₹5000), scan a QR code, and leave an optional name and message. All donations are stored and displayed in a recent donations list.",
+  "features": [
+    "Preset donation amounts: ₹5, ₹10, ₹50, ₹100, ₹500, ₹1000, ₹5000",
+    "UPI QR code display when amount is selected",
+    "Optional donor name and message",
+    "Recent donations list",
+    "Devotional saffron/orange/gold Hindu theme",
+    "Lord Krishna with cow hero image",
+    "Backend donation record storage"
+  ],
+  "category": "charity",
+  "tags": [
+    "donation",
+    "upi",
+    "hindu",
+    "charity",
+    "gau-mata",
+    "devotional"
+  ],
+  "last_updated": "2026-04-22T18:14:44.397Z"
+}

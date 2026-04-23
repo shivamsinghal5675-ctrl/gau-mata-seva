@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: Fraunces;
+    --font-body: Lora;
+    --font-mono: GeistMono;
+    --radius: 0.75rem;
+
+    /* Warm cream background */
+    --background: 0.97 0.025 72;
+    --foreground: 0.2 0.05 42;
+    --card: 0.995 0.03 74;
+    --card-foreground: 0.2 0.05 42;
+    --popover: 0.995 0.03 74;
+    --popover-foreground: 0.2 0.05 42;
+
+    /* Saffron primary */
+    --primary: 0.6 0.22 46;
+    --primary-foreground: 0.99 0.01 72;
+
+    /* Gold secondary */
+    --secondary: 0.7 0.18 80;
+    --secondary-foreground: 0.2 0.05 42;
+
+    --muted: 0.93 0.07 52;
+    --muted-foreground: 0.48 0.07 46;
+
+    /* Gold accent */
+    --accent: 0.75 0.2 82;
+    --accent-foreground: 0.2 0.05 42;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0.01 72;
+
+    --border: 0.9 0.07 52;
+    --input: 0.96 0.04 74;
+    --ring: 0.6 0.22 46;
+
+    --chart-1: 0.6 0.22 46;
+    --chart-2: 0.7 0.18 80;
+    --chart-3: 0.55 0.22 25;
+    --chart-4: 0.45 0.12 65;
+    --chart-5: 0.68 0.2 50;
+
+    --sidebar: 0.97 0.025 72;
+    --sidebar-foreground: 0.2 0.05 42;
+    --sidebar-primary: 0.6 0.22 46;
+    --sidebar-primary-foreground: 0.99 0.01 72;
+    --sidebar-accent: 0.75 0.2 82;
+    --sidebar-accent-foreground: 0.2 0.05 42;
+    --sidebar-border: 0.9 0.07 52;
+    --sidebar-ring: 0.6 0.22 46;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .font-display {
+    font-family: var(--font-display), serif;
+  }
+
+  .font-body {
+    font-family: var(--font-body), serif;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono), monospace;
+  }
+
+  .shadow-devotional {
+    box-shadow: 0 4px 24px oklch(0.6 0.22 46 / 0.15), 0 1px 4px
+      oklch(0.6 0.22 46 / 0.08);
+  }
+
+  .shadow-gold {
+    box-shadow: 0 2px 16px oklch(0.75 0.2 82 / 0.25), 0 1px 4px
+      oklch(0.75 0.2 82 / 0.12);
+  }
+
+  .border-gold {
+    border-color: oklch(var(--accent));
+  }
+
+  .bg-saffron-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.6 0.22 46) 0%,
+      oklch(0.7 0.18 80) 100%
+    );
+  }
+
+  .text-gold {
+    color: oklch(0.65 0.18 72);
+  }
+}
+
+@font-face {
+  font-family: Fraunces;
+  src: url(/assets/fonts/Fraunces.woff2) format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Lora;
+  src: url(/assets/fonts/Lora.woff2) format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: GeistMono;
+  src: url(/assets/fonts/GeistMono.woff2) format("woff2");
+  font-weight: 400 500;
+  font-display: swap;
+}
